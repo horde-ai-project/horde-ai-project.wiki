@@ -1,0 +1,1 @@
+Copyright (c) 2026 Adam Webber · [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0) · Docs synced from `main` · Placeholders only (`<api_key>`, `<set-your-own-passphrase>`)
