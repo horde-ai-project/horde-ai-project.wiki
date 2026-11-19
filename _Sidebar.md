@@ -2,6 +2,7 @@
 
 - [[Home]]
 - [[Getting-Started]]
+- [[Three-Machine-Mesh]]
 - [[Operations]]
 - [[API]]
 - [[Troubleshooting]]

@@ -1,6 +1,6 @@
 # Getting started
 
-One page to go from zero to a running Horde node. For full install notes (Windows + Linux, env table, mesh safety), see [INSTALL.md in the repo](https://github.com/horde-ai-project/horde-ai-project/blob/main/docs/INSTALL.md). Day-to-day tasks: [[Operations]]. Endpoint reference: [[API]].
+One page to go from zero to a running Horde node. For a plain-language story that continues from here to **two more computers** on an invite mesh, see [[Three-Machine-Mesh]]. For full install notes (Windows + Linux, env table, mesh safety), see [INSTALL.md in the repo](https://github.com/horde-ai-project/horde-ai-project/blob/main/docs/INSTALL.md). Day-to-day tasks: [[Operations]]. Endpoint reference: [[API]].
 
 Copyright (c) 2026 Adam Webber.
 
@@ -168,6 +168,7 @@ Quick demo script: `./scripts/demo-two-node.sh`.
 
 | Page / doc | Use when |
 |------------|----------|
+| [[Three-Machine-Mesh]] | Example story: first host + two joiners |
 | [[Operations]] | Host, Nodes, Jobs, Monitor, drain, mute, export, diagnostics |
 | [[API]] | Endpoint overview and OpenAPI link |
 | [[Troubleshooting]] | Join checks and common failures |

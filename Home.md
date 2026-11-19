@@ -13,6 +13,7 @@ Licensed under the [PolyForm Noncommercial License 1.0.0](https://polyformprojec
 | Page | What it covers |
 |------|----------------|
 | [[Getting-Started]] | Install Rust, build, set passphrase, first run, open the UI |
+| [[Three-Machine-Mesh]] | Example story: install on a first host, then invite two more computers |
 | [[Operations]] | Day-to-day how-to: Host, Nodes, Jobs, Monitor, drain, mute, templates, export, diagnostics, shortcuts |
 | [[API]] | HTTP endpoint overview for operators and studio integrators |
 | [[Troubleshooting]] | Join diagnostics and common setup checks |
